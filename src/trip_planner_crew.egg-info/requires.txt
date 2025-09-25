@@ -1,0 +1,11 @@
+crewai==0.193.2
+unstructured==0.10.25
+pyowm==3.5.0
+tools==0.1.9
+python-dotenv==1.0.0
+duckduckgo-search==8.1.1
+langchain-openai==0.3.33
+langchain==0.3.27
+fastapi==0.115.0
+uvicorn[standard]==0.31.0
+pydantic>=2.4.2

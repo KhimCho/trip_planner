@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: trip-planner-crew
+Version: 0.1.0
+Summary: simple ai trip planner
+Author-email: Your Name <you@example.com>
+Requires-Python: <3.12,>=3.10
+Requires-Dist: crewai==0.193.2
+Requires-Dist: unstructured==0.10.25
+Requires-Dist: pyowm==3.5.0
+Requires-Dist: tools==0.1.9
+Requires-Dist: python-dotenv==1.0.0
+Requires-Dist: duckduckgo-search==8.1.1
+Requires-Dist: langchain-openai==0.3.33
+Requires-Dist: langchain==0.3.27
+Requires-Dist: fastapi==0.115.0
+Requires-Dist: uvicorn[standard]==0.31.0
+Requires-Dist: pydantic>=2.4.2
